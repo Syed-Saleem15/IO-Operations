@@ -1,0 +1,4 @@
+Greetings for the day,
+Welcome to the data science class 
+Python is good
+Today is Sunday
